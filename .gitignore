@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Environment/config
+.env
+.env.*
+!.env.example
+
+# IDE/OS
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime data
+chroma_store/
+*.sqlite3
+*.db
+*.log
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Build
+dist/
+build/
+
